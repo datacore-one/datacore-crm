@@ -162,16 +162,6 @@ python crm_cli.py maintenance --check-duplicates
 python crm_cli.py maintenance --validate
 ```
 
-### relationship_cli.py - Relationship Analysis
-
-```bash
-# Analyze relationship network
-python relationship_cli.py analyze --space 0-personal
-
-# Generate network graph
-python relationship_cli.py graph --output network.png
-```
-
 ### vcard_adapter.py - vCard Processing
 
 ```bash
