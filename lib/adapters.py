@@ -363,6 +363,9 @@ def get_adapters(data_root: Path = None, spaces: Dict = None) -> List[CRMAdapter
 
     if spaces is None:
         try:
+            _dc_lib = str(data_root / '.datacore' / 'modules' / 'datacortex' / 'lib')
+            if _dc_lib not in sys.path:
+                sys.path.insert(0, _dc_lib)
             from zettel_db import SPACES
             spaces = SPACES
         except ImportError:
